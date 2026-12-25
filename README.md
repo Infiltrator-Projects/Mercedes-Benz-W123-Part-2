@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W123 · Part 2](previewimage.png)
 
+## History
+
+Two very different interpretations of the 123 series appeared in 1977. At Geneva in March, Mercedes-Benz showed the **C123 Coupé**. Shortening the saloon’s wheelbase by 85 mm and lowering the roof gave the two-door car its own proportions. With all four windows down, there was an uninterrupted opening along each side.
+
+At Frankfurt in September, the company presented its first factory series-production estate. The letter T stood for *Touristik und Transport*. The S123 kept the saloon’s wheelbase, added a large tailgate and used hydropneumatic rear self-levelling to maintain ride height with a full load.
+
+Production of the estate began in Bremen in 1978, opening a new chapter for a plant then associated with commercial vehicles. There is a small clue to the estate’s origins in the 300 TD badge. The T identifies the body style and the D the diesel engine. Only the models explicitly marked Turbo had a turbocharger.
+
 ## Installation
 
 1. [Download 900001123.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W123-Part-2/raw/refs/heads/main/production/900001123.zip).
