@@ -14,8 +14,8 @@ Production of the estate began in Bremen in 1978, opening a new chapter for a pl
 
 ## Installation
 
-1. [Download 900001123.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W123-Part-2/raw/refs/heads/main/production/900001123.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900001123.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W123-Part-2/raw/refs/heads/main/production/900001123.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900001123/workshopconfig.ini`.
 
 ## Vehicles
